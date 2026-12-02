@@ -1,6 +1,14 @@
-# Awesome-Workforce-Costing-Labor-Analytics
+![Awesome Workforce Costing & Labor Analytics](assets/banner.svg)
 
-## Top Workforce Costing & Labor Analytics Ecosystem
+<p align="left">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 💼 Awesome-Workforce-Costing-Labor-Analytics
+
+## 📊 Top Workforce Costing & Labor Analytics Ecosystem
 
 
 
@@ -40,95 +48,52 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## SaaS/Hosted Platforms
+## 📈 Sector Overview & Market Dynamics
+
+The global Workforce Management (WFM) and labor analytics market is valued at approximately **$10.6B–$11.1B in 2026** (up from ~$9.6B–$10.1B in 2025, with broader HCM-inclusive estimates reaching $11.6B–$20.6B). The sector is **moderately fragmented**: while enterprise HCM consolidators (such as UKG, Workday, ADP, and Dayforce) command the upper tier, no single vendor holds a dominant monopoly, leaving room for specialized SME, agency, and vertical-specific tools.
+
+## ☁️ SaaS/Hosted Platforms
+
+| Product | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Revenue / Valuation) | Key Capabilities |
+| :--- | :--- | :--- | :--- | :--- |
+| **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)** | $20/mo base + $10/user/mo (Premium) | 30-day free trial (full time-tracking & scheduling; requires QuickBooks Online) | **$21.4B** annual revenue (Intuit FY26) | Job Costing by Team Member report with regular, overtime, and double-time pay rates; CSV export. |
+| **[UKG Pro Workforce Management](https://www.ukg.com/)** | ~$27/employee/mo (PEPM, enterprise baseline) | No free tier or self-serve trial; guided sales demo only | **~$4.7B–$5B** annual revenue ($3B+ ARR) | Projected Totals Explores report on wages, hours, and days by employee, job, cost center, and paycode. |
+| **[Dayforce](https://www.dayforce.com/)** | ~$22–$31/employee/mo (PEPM) | No free tier or self-serve trial; guided sales demo only | **~$1.89B** TTM revenue (2025) | Payroll Earnings & Deductions, WFM Attendance, and Workforce Movement dashboards for cost signal detection. |
+| **[Paylocity Time & Labor](https://www.paylocity.com/products/hr/time-and-labor/)** | ~$22–$32/employee/mo (PEPM; ~$5 PEPM base) | No free tier or self-serve trial; guided sales demo only | **$1.77B** annual revenue (FY26) | AI-optimized scheduling adapting to budgets and sales forecasts; real-time labor cost analytics and overtime rules. |
+| **[Gusto Workforce Management](https://gusto.com/product/hr/workforce-management-software)** | $49/mo base + $6/person/mo (Simple) | No traditional free trial; free account exploration before running payroll | **$1B+** TTM revenue (**$9.3B** valuation) | Integrated scheduling, time tracking, and labor costing reports with automated overtime prevention and payroll sync. |
+| **[Rippling](https://www.rippling.com/)** | $8/employee/mo (PEPM) + platform base fee | No standard free trial (14-day trial on select IT modules; guided demo) | **$1B+** ARR (**$16.8B** valuation) | Tracks hours against locations, departments, and jobs; automates shift differentials, piece rate, and overtime pay. |
+| **[Deltek Replicon](https://www.deltek.com/products/replicon/)** | ~$6–$12/user/mo (entry-level time & attendance) | No permanent free tier; guided sales demo only | **Multi-billion** parent (Roper Technologies subsidiary) | AI-powered time tracking, project costing, billing, and labor compliance across 145+ jurisdictions; Tableau/Power BI integration. |
+| **[Clockify](https://clockify.me/)** | $3.99/seat/mo (Basic, billed annually) | Free forever: max 5 active users, 31-day report window, PDF-only export | **~$50M–$100M** est. annual revenue (CAKE.com) | Billable and cost rates per user/project to calculate profit as billable amount minus configured cost. |
+| **[BigTime](https://www.bigtime.net/)** | $20/user/mo (Essentials) | No free tier or free trial; guided sales demo only | **~$30M–$40M+** est. annual revenue ($167M raised) | Rate card management, project budgeting, Scheduled vs. Actual reporting (hours, cost, revenue, margin). |
+| **[Harvest](https://www.getharvest.com/)** | $9/seat/mo (Teams, billed annually) + usage | Free forever: 1 user (1 seat) and 2 active projects | **Private** (acquired by Bending Spoons; SMB-scale) | Time tracking with project budgets, billable rates, and profitability reporting for services firms and agencies. |
 
 
 
-- **[Gusto Workforce Management](https://gusto.com/product/hr/workforce-management-software)**  
+## 🛠️ Open-Source GitHub Projects
 
-  Integrated scheduling, time tracking, and labor costing reports with industry benchmarks; automates overtime prevention and syncs directly to payroll for real-time labor cost visibility .
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Open-source data exploration and BI platform for building custom labor cost, utilization, and margin dashboards on top of time-tracking and payroll databases.
 
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Self-hostable BI tool for querying and visualizing labor cost vs. billing data when paired with SQL-backed time-tracking and payroll systems.
 
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+  Open-source HRMS foundation with attendance, timesheets, and payroll modules that can be extended for labor cost analytics and project costing.
 
-- **[QuickBooks Time](https://quickbooks.intuit.com/time-tracking/)**  
+- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+  Modern self-hosted time tracker for freelancers and agencies with project budgets, billable rates, client management, and team reporting.
 
-  Job Costing by Team Member report displays regular, overtime, and double-time hours with configured pay rates, filterable by job, customer, or team member; CSV export available .
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+  Established open-source time tracking with customer/project attribution and rate configuration; supports billable vs. cost rates for margin analysis.
 
+- **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+  Tag-based self-hosted time tracking server with no rigid project hierarchy, ideal for flexible labor-hour categorization and custom reporting.
 
-
-- **[Harvest](https://www.getharvest.com/)**  
-
-  Time tracking with project budgets, billable rates, and profitability reporting; lighter on workforce compliance than enterprise WFM suites, focused on services firms and agencies.
-
-
-
-- **[Deltek Replicon](https://www.deltek.com/products/replicon/)**  
-
-  AI-powered time tracking with project costing, billing support, and labor compliance across 145+ jurisdictions; captures time from 100+ work apps and integrates with Tableau/Power BI .
-
-
-
-- **[BigTime](https://www.bigtime.net/)**  
-
-  Professional services platform with rate card management, project budgeting, Scheduled vs. Actual reporting (hours, cost, revenue, margin), and multi-level approvals for cost control .
-
-
-
-- **[Clockify](https://clockify.me/)**  
-
-  Time tracking with labor cost and profit features on Pro/Enterprise plans; defines billable and cost rates per user/project to calculate profit as billable amount minus configured cost .
-
-
-
-- **[Paylocity Time & Labor](https://www.paylocity.com/products/hr/time-and-labor/)**  
-
-  AI-optimized scheduling that adapts to budgets and sales forecasts; real-time analytics on labor costs with automated policy enforcement and overtime management .
-
-
-
-- **[UKG Pro Workforce Management](https://www.ukg.com/)**  
-
-  Time and Labor Projected Totals Explores report on projected wages, hours, and days by employee, job, cost center, and paycode—useful for budget verification and identifying over/under-utilization .
-
-
-
-- **[Dayforce](https://www.dayforce.com/)**  
-
-  May 2026 release adds Payroll Earnings and Deductions dashboard for consolidated payroll spend and labor cost drivers, plus WFM Attendance and Workforce Movement dashboards for earlier cost signal detection .
-
-
-
-- **[Rippling](https://www.rippling.com/)**  
-
-  Tracks worker hours against locations, departments, and jobs for simplified job costing; automates shift differentials, piece rate, and overtime pay with real-time attendance alerts .
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[TimeTracker (DRYTRIX)](https://github.com/DRYTRIX/TimeTracker)**  
-
-  Self-hosted time tracking with project management, client invoicing, and Peppol e-invoicing; GPL-3.0, Docker-deployable on NAS/VPS/Raspberry Pi with no per-seat fees; supports persistent server-side timers .
-
-
+- **[TimeTracker (DRYTRIX)](https://github.com/DRYTRIX/TimeTracker)** [![GitHub stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
+  Self-hosted time tracking with project management, client invoicing, and Peppol e-invoicing; GPL-3.0, Docker-deployable on NAS/VPS/Raspberry Pi with no per-seat fees.
 
 - **[Workers Control](https://pypi.org/project/workers-control/)**  
-
-  Self-hosted web app for labour time accounting designed for communities and cooperatives; AGPL-licensed Python application with demo instance available; focused on equitable, self-managed time tracking rather than commercial job costing .
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **Kimai** — Established open-source time tracking with customer/project attribution and rate configuration; supports billable vs. cost rates for margin analysis, though reporting depth varies by plugin.
-
-- **Frappe HR** — HRMS foundation with attendance and timesheets; payroll modules can be extended for labor cost analytics, but job costing requires custom development.
-
-- **Metabase / Superset** — Open-source BI tools for building custom labor cost dashboards when paired with time tracking and payroll data in a database.
+  Self-hosted web app for labour time accounting designed for communities and cooperatives; AGPL-licensed Python application focused on equitable, self-managed time tracking.
 
 
 
@@ -136,7 +101,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -154,7 +119,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -170,9 +135,20 @@ Star the repo if you find it useful!
 
 
 
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Workforce-Costing-Labor-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Workforce-Costing-Labor-Analytics&type=date&legend=top-left)
+
+## ☕ Support
+
+Thank you for exploring **Awesome Workforce Costing & Labor Analytics**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** the repository to help others discover it
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your operations, finance, and engineering teams
+
+You can also support the maintainer directly via [GitHub Sponsors (Buy Me a Coffee)](https://github.com/sponsors/ishandutta2007) ☕.
+
 ---
-
-
 
 **Made for operations managers, agency owners, finance teams, and developers building transparent, self-hostable labor costing systems.**  
 
