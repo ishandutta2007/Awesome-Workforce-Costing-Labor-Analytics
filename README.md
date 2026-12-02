@@ -71,25 +71,25 @@ The global Workforce Management (WFM) and labor analytics market is valued at ap
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Open-source data exploration and BI platform for building custom labor cost, utilization, and margin dashboards on top of time-tracking and payroll databases.
 
-- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Self-hostable BI tool for querying and visualizing labor cost vs. billing data when paired with SQL-backed time-tracking and payroll systems.
 
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Open-source HRMS foundation with attendance, timesheets, and payroll modules that can be extended for labor cost analytics and project costing.
 
-- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
+- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers)  
   Modern self-hosted time tracker for freelancers and agencies with project budgets, billable rates, client management, and team reporting.
 
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   Established open-source time tracking with customer/project attribution and rate configuration; supports billable vs. cost rates for margin analysis.
 
-- **[Traggo](https://github.com/traggo/server)** [![GitHub stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
+- **[Traggo](https://github.com/traggo/server)** [![GitHub_Stars](https://img.shields.io/github/stars/traggo/server?style=social&color=white)](https://github.com/traggo/server/stargazers)  
   Tag-based self-hosted time tracking server with no rigid project hierarchy, ideal for flexible labor-hour categorization and custom reporting.
 
-- **[TimeTracker (DRYTRIX)](https://github.com/DRYTRIX/TimeTracker)** [![GitHub stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
+- **[TimeTracker (DRYTRIX)](https://github.com/DRYTRIX/TimeTracker)** [![GitHub_Stars](https://img.shields.io/github/stars/DRYTRIX/TimeTracker?style=social&color=white)](https://github.com/DRYTRIX/TimeTracker/stargazers)  
   Self-hosted time tracking with project management, client invoicing, and Peppol e-invoicing; GPL-3.0, Docker-deployable on NAS/VPS/Raspberry Pi with no per-seat fees.
 
 - **[Workers Control](https://pypi.org/project/workers-control/)**  
