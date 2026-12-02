@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="100%" height="300">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)"/>
+
+  <!-- Subtle Grid Lines (Background) -->
+  <g stroke="#334155" stroke-width="1" opacity="0.35">
+    <line x1="0" y1="75" x2="1200" y2="75"/>
+    <line x1="0" y1="150" x2="1200" y2="150"/>
+    <line x1="0" y1="225" x2="1200" y2="225"/>
+    <line x1="200" y1="0" x2="200" y2="300"/>
+    <line x1="400" y1="0" x2="400" y2="300"/>
+    <line x1="600" y1="0" x2="600" y2="300"/>
+    <line x1="800" y1="0" x2="800" y2="300"/>
+    <line x1="1000" y1="0" x2="1000" y2="300"/>
+  </g>
+
+  <!-- Animated Analytics Bars (Background, right side) -->
+  <g opacity="0.65">
+    <rect x="860" y="180" width="28" height="90" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="90;130;90" dur="3.2s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="180;140;180" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="905" y="150" width="28" height="120" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="120;160;120" dur="2.8s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="150;110;150" dur="2.8s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="950" y="120" width="28" height="150" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="150;190;150" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="120;80;120" dur="3.6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="995" y="160" width="28" height="110" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="110;145;110" dur="3.0s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="160;125;160" dur="3.0s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1040" y="100" width="28" height="170" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="170;200;170" dur="3.4s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="100;70;100" dur="3.4s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="1085" y="135" width="28" height="135" rx="4" fill="url(#barGrad)">
+      <animate attributeName="height" values="135;175;135" dur="2.9s" repeatCount="indefinite"/>
+      <animate attributeName="y" values="135;95;135" dur="2.9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Animated Trend Line (Background) -->
+  <path d="M 850 200 Q 920 140, 980 155 T 1120 95" fill="none" stroke="url(#accentGrad)" stroke-width="3" stroke-dasharray="8 6" opacity="0.7">
+    <animate attributeName="stroke-dashoffset" values="0;-28" dur="2s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- Foreground Title & Subtitle (Always on top, high contrast) -->
+  <g>
+    <rect x="60" y="72" width="6" height="156" rx="3" fill="url(#accentGrad)"/>
+    <text x="88" y="132" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Workforce Costing
+    </text>
+    <text x="88" y="176" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="url(#accentGrad)" letter-spacing="-0.5">
+      &amp; Labor Analytics
+    </text>
+    <text x="88" y="218" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Tools for Labor Cost, Job Costing &amp; Margin Insights
+    </text>
+  </g>
+</svg>
